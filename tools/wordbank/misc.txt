@@ -1,0 +1,10 @@
+#adv
+همیشه:hamiSe هرگز:hargez گاهی:gAhi اغلب:aqlab معمولا:ma'mulan حالا:hAlA اکنون:aknun الان:alAn بعد:ba'd قبل:qabl سپس:sepas بعدا:ba'dan قبلا:qablan فورا:fowran ناگهان:nAgahAn دوباره:dobAre باز:bAz هنوز:hanuz دیر:dir زود:zud اینجا:injA آنجا:AnjA همه‌جا:hamejA هیچ‌جا:hicjA خیلی:xeyli بسیار:besyAr کمی:kami تقریبا:taqriban کاملا:kAmelan واقعا:vAqe'an حتما:hatman شاید:SAyad البته:albatte مخصوصا:maxsusan فقط:faqat تنها:tanhA حتی:hattA نیز:niz هم:ham چنین:conin چنان:conAn این‌گونه:ingune آن‌گونه:Angune چطور:cetowr چگونه:cegune چرا:cerA کجا:kojA کی:key چقدر:ceqadr آهسته:Aheste تندتند:tondtond یواش:yavAS باهم:bAham جداگانه:jodAgAne مستقیم:mostaqim امروزه:emruze پیوسته:peyvaste اصلا:aslan ابدا:abadan سرانجام:sarAnjAm آخرین:Axarin اولین:avvalin همچنان:hamcenAn همچنین:hamcenin درضمن:darzemn وگرنه:vagarna بنابراین:banAbarin
+#pron
+من:man تو:to او:u ما:mA شما:SomA ایشان:iSAn آن‌ها:AnhA این‌ها:inhA این:in آن:An خود:xod خودم:xodam خودت:xodat خودش:xodaS همه:hame هیچ:hic هرکس:harkas کسی:kasi چه:ce که:ke کدام:kodAm چند:cand فلان:felAn دیگر:digar دیگری:digari بعضی:ba'zi برخی:barxi یکدیگر:yekdigar همدیگر:hamdigar همین:hamin همان:hamAn چیزی:cizi
+#prep
+از:az به:be با:bA بی:bi برای:barAy تا:tA بر:bar در:dar جز:joz مانند:mAnand درباره:darbAre بدون:bedune نزد:nazd پیش:piS پس:pas توسط:tavassot مثل:mesl طبق:tebq ضد:zed سوی:suy به‌سوی:besuy
+#conj
+و:va یا:yA اما:ammA ولی:vali اگر:agar چون:cun زیرا:zirA پس:pas تا:tA بلکه:balke لیکن:likan مگر:magar گرچه:garce هرچند:harcand وقتی:vaqti
+#part
+بله:bale آری:Ari نه:na خیر:xeyr آیا:AyA را:rA ای:ey آفرین:Afarin ممنون:mamnun لطفا:lotfan ببخشید:bebaxSid افسوس:afsus وای:vAy آخ:Ax
